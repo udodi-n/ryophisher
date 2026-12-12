@@ -1,0 +1,16 @@
+{
+  "name": "ryophisher",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "build.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --ignore /public/pages.json build.js"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

@@ -1,0 +1,6 @@
+# Direct Python dependencies for backend/server.py
+fastapi==0.166.0
+uvicorn==0.56.0
+python-socketio==5.19.0
+rich==15.0.0
+pyfiglet==1.0.4
